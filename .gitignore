@@ -1,0 +1,47 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Generated databases
+chroma_db/
+chroma_db_backup/
+chroma_db_backup.zip
+
+# Large datasets and generated files
+audio/
+cwh_audio.zip
+chunks/
+cleaned_transcripts/
+embeddings/
+transcripts/
+
+# Model and cache files
+.cache/
+cache/
+models/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

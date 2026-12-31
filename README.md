@@ -4,7 +4,7 @@ An AI-powered bilingual teaching assistant that helps students learn backend dev
 
 ## 📌 Project Overview
 
-CWH AI Teaching Assistant is a Retrieval-Augmented Generation (RAG) based application that allows students to ask questions about backend development and receive relevant, context-aware answers from recorded educational lectures.
+AI Teaching Assistant is a Retrieval-Augmented Generation (RAG) based application that allows students to ask questions about backend development and receive relevant, context-aware answers from recorded educational lectures.
 
 The system processes English and Hindi lecture content, converts it into searchable text, generates semantic embeddings, and retrieves relevant lecture segments to generate answers using a locally running Large Language Model.
 
@@ -18,7 +18,7 @@ This project aims to simplify the learning process by providing an AI-powered as
 
 ## 💡 Proposed Solution
 
-The CWH AI Teaching Assistant provides:
+The AI Teaching Assistant provides:
 
 - Natural-language question answering.
 - Support for Hindi and English queries.
@@ -109,7 +109,7 @@ Recorded Lecture Videos / Audio
 ## 📂 Project Structure
 
 ```text
-CWH_AI_Teaching_Assistant/
+AI_Teaching_Assistant/
 │
 ├── frontend/                 # User interface
 ├── scripts/                  # Supporting scripts

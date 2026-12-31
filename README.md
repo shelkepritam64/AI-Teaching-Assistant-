@@ -1,4 +1,4 @@
-# 🎓 CWH AI Teaching Assistant
+# 🎓 AI Teaching Assistant
 
 An AI-powered bilingual teaching assistant that helps students learn backend development concepts through intelligent question answering using recorded lecture content.
 
